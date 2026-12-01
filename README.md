@@ -7,4 +7,5 @@ My solutions for Calico Fall 2026. Registered as a solo participant in this team
 - Schedule (8)
 - Forgor (10)
 - Shock (11)
+
 For a total of 61 points.
